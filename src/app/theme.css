@@ -1,0 +1,45 @@
+/* Brand values: every colour and the font are defined here and nowhere else. */
+:root {
+  --color-accent: #004cab;
+  /* mascot: the logo's own colours, used by Sura only */
+  --sura-cyan: #00a0e0;
+  --sura-green: #b0d050;
+  --sura-orange: #f09040;
+  --sura-magenta: #c050a0;
+  --sura-white: #ffffff;
+  --sura-line: #004cab;
+  /* the four logo colours as surfaces. Pink is a lighter tint of the logo's, so dark text passes 4.5:1 */
+  --surface-green: #b0d050;
+  --surface-orange: #f09040;
+  --surface-pink: #eb9bd0;
+  /* website directions (Part E): warm off-white, soft tints of the logo colours, and Sura's sea */
+  --color-rule-warm: oklch(90% 0.02 80);
+  --warm-paper: oklch(97.5% 0.014 80);
+  --tint-blue: oklch(94% 0.035 232);
+  --tint-green: oklch(95% 0.055 120);
+  --tint-orange: oklch(94% 0.045 65);
+  --tint-pink: oklch(94% 0.035 345);
+  --sea: oklch(94% 0.045 225);
+  --sea-deep: oklch(86% 0.075 225);
+  --sand: oklch(94.5% 0.045 85);
+  --color-accent-deep: #003a85;
+  --color-accent-soft: oklch(95% 0.025 258);
+  --color-accent-ink: oklch(99% 0.004 258);
+  --color-accent-ink-2: oklch(90% 0.035 258);
+  --color-focus: #004cab;
+  --color-paper: oklch(99% 0.003 258);
+  --color-paper-2: oklch(96.5% 0.008 258);
+  --color-paper-3: oklch(93.5% 0.012 258);
+  --color-ink: oklch(24% 0.025 258);
+  --color-ink-2: oklch(38% 0.025 258);
+  --color-muted: oklch(50% 0.025 258);
+  --color-rule: oklch(89% 0.014 258);
+  --color-success: oklch(44% 0.1 152);
+  --color-success-soft: oklch(95% 0.035 152);
+  --color-warning: oklch(46% 0.095 68);
+  --color-warning-soft: oklch(95% 0.055 85);
+  --color-error: oklch(46% 0.175 27);
+  --color-error-soft: oklch(95% 0.028 27);
+  --font-body: var(--font-atkinson), system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: var(--font-body);
+}

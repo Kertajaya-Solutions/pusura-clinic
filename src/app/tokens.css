@@ -1,0 +1,15 @@
+/* Shared scale: type, space (4 px), radius, motion. Colours and fonts are in theme.css. */
+:root {
+  --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.1875rem; --text-xl: 1.4375rem; --text-2xl: 1.75rem;
+  --text-display: clamp(2.25rem, 0.8rem + 4.8vw, 4.75rem); --text-section: clamp(1.75rem, 1.2rem + 1.6vw, 2.5rem); --text-title: var(--text-lg); --text-lead: var(--text-lg);
+  --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px;
+  --radius-control: 6px; --radius-panel: 12px; --rule-hair: 1px;
+  --control: 44px; --control-site: 48px;
+  --bar-h: 48px; --header-h: 56px;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --dur-press: 160ms; --dur-arrive: 240ms;
+  --container: 1200px; --gutter: 24px;
+  --tracking-display: -0.02em;
+  --z-sticky: 200;
+}
+@media (max-width: 40rem) { :root { --gutter: 16px; } }

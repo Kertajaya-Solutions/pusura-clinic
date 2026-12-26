@@ -1,0 +1,27 @@
+# --- mandatory: secrets and credentials ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+*.tfstate
+*.tfstate.*
+
+# --- mandatory: local agent and tool files ---
+CLAUDE.local.md
+graphify-out/
+.DS_Store
+
+# --- profile-specific ---
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# --- project-specific ---
+.vercel/
