@@ -137,7 +137,7 @@ function Exam({ state, visit, onSave }: { state: State; visit: Visit; onSave: ()
                     </tr>
                   );
                 })}
-                {!rx.length && !editing && <tr><td colSpan={4} className="muted">Tidak ada obat.</td></tr>}
+                {!rx.length && <tr><td colSpan={4} className="muted">{editing ? 'Belum ada obat. Tambahkan di baris bawah.' : 'Tidak ada obat.'}</td></tr>}
               </tbody>
             </table>
             </div>

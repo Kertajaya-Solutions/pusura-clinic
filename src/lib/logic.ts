@@ -225,6 +225,17 @@ export function dashboard(s: State, filter: { branchId: string; period: Period; 
   };
 }
 
+// Whole percentages that add up to exactly 100 (largest remainder). All zero when there is nothing to share.
+export function shares(counts: number[]): number[] {
+  const total = counts.reduce((a, b) => a + b, 0);
+  if (!total) return counts.map(() => 0);
+  const out = counts.map((c) => Math.floor((c * 100) / total));
+  const rest = (i: number) => (counts[i] * 100) % total;
+  const order = counts.map((_, i) => i).sort((a, b) => rest(b) - rest(a));
+  for (let i = 0, left = 100 - out.reduce((a, b) => a + b, 0); i < left; i++) out[order[i]]++;
+  return out;
+}
+
 export function grade(answers: number[]) {
   const score = Math.round((QUIZ.filter((q, i) => answers[i] === q.answer).length / QUIZ.length) * 100);
   return { score, pass: score >= PASS_MARK };

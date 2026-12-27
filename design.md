@@ -23,14 +23,22 @@ On the website the object is the next free time. In the ERP it is the patient in
 ## Never
 Eyebrow, tracked capitals, middle-dot strings, side stripes, icon tiles, equal card grids (except the three Promo packages, asked for by the owner), drawn buildings, invented numbers or claims.
 
+## Staff screens and LMS (Part F, 2026-12-27)
+- **One header** for ERP and LMS: white (warm in the LMS), the logo on its blue chip, the current screen on a soft blue.
+- **ERP:** a calm tool. White surface, space and hairlines, one tint for the toolbar, one main figure or object per screen. No Sura, no logo-colour surfaces, no cream page.
+- **LMS:** a friendly place to learn. Warm page, soft shapes, a reading column, text 16 px or more. The certificate is a printed document: square double frame, no soft corners.
+- **Pendaftaran:** the bookings and the queue are the page; finding a patient, payer and "Masukkan antrean" are one tinted panel beside them.
+- **Apotek:** online orders first, then the prescription in hand (tinted blue while being prepared). Low stock is named at the top and listed on red; normal stock is quiet.
+- **Charts:** revenue per unit is sorted horizontal bars in one blue (compare amounts, names stay readable). Payer share is one stacked bar (parts of a whole) in three steps of blue, each with name, percent and count.
+
 ## Status
-Built: shell, Beranda, Dokter. The other screens use the old layouts with the new tokens until stage 2.
+Built: shell, Beranda, Dokter (Part C), public website (Part E), Manajemen and LMS (Part F step 1), Pendaftaran, Apotek and Dokter (step 2).
 
 ## Mascot: Sura, the little shark
 Chosen by the owner on 2026-12-25 (direction 1). Shapes and poses (greet, point, cheer, wait) live in `src/lib/sura.ts`; the component is `src/app/sura.tsx`. The cross on the belly is cut from the logo file, not redrawn, and is left out in one colour and at 32 px.
 
 - **Where, at most once per screen:** beside the booking steps and on the finished booking; at the start of Prosedur layanan; empty cart, no search result, no job opening; beside the children's care picture on Beranda, with "Berani periksa."
-- **Never:** IGD, allergy warnings, rejected prescriptions, medicine products or their pages, Promo, any ERP screen, LMS lessons.
+- **Never:** IGD, allergy warnings, rejected prescriptions, medicine products or their pages, Promo, any ERP screen, LMS lessons or quiz. One exception since 2026-12-27 (Part F): once on the finished certificate screen, still, not on the printed page.
 - **Voice:** short, warm, practical. No medical advice, no promise about results, no baby talk.
 - **Motion:** only the celebration, once, 240 ms. With reduced motion it only fades in, without scaling. Decorative, so hidden from screen readers.
 - Hallmark gate 80 (no drawn characters) is waived for Sura only, at the owner's request.

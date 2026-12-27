@@ -3,7 +3,7 @@ import { test } from 'node:test';
 import { DEMO_TODAY, DEMO_TOMORROW, MEDICINES, QUIZ, TAKEN_SLOTS, seed } from '../src/lib/data.ts';
 import {
   addPatient, advance, age, nextByDoctor, nextFree, allergyConflicts, approve, book, conflicting, dashboard, duplicateNik, grade, handOver, prepare, prescribe, register,
-  slots, submitQuiz,
+  shares, slots, submitQuiz,
 } from '../src/lib/logic.ts';
 
 const slotId = `d1|${DEMO_TODAY}|11:00`;
@@ -153,4 +153,11 @@ test('the soonest doctors start at different hours and keep their own free times
   assert.deepEqual(rows.map((r) => [r.doctor.id, r.times[0].time]), [['d2', '09:00'], ['d4', '10:00'], ['d1', '11:00']]);
   assert.ok(rows.every((r) => r.times.length === 3 && r.times.every((x) => x.doctor === r.doctor && !TAKEN_SLOTS.has(x.id))));
   assert.deepEqual(nextByDoctor(seed(), { branchId: 'candi' }).map((r) => r.doctor.id), ['d8']);
+});
+
+test('payer shares add up to exactly 100', () => {
+  assert.deepEqual(shares([172, 201, 128]), [34, 40, 26]);
+  assert.deepEqual(shares([1, 1, 1]), [34, 33, 33]);
+  assert.deepEqual(shares([0, 3, 0]), [0, 100, 0]);
+  assert.deepEqual(shares([0, 0, 0]), [0, 0, 0]);
 });

@@ -27,6 +27,9 @@
   --color-accent-ink: oklch(99% 0.004 258);
   --color-accent-ink-2: oklch(90% 0.035 258);
   --color-focus: #004cab;
+  /* payer shares: three steps of the brand blue, always labelled. Red, amber and green stay status only */
+  --color-series-2: color-mix(in oklab, var(--color-accent) 55%, var(--color-paper));
+  --color-series-3: color-mix(in oklab, var(--color-accent) 25%, var(--color-paper));
   --color-paper: oklch(99% 0.003 258);
   --color-paper-2: oklch(96.5% 0.008 258);
   --color-paper-3: oklch(93.5% 0.012 258);

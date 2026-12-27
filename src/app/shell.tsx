@@ -61,7 +61,7 @@ export function Shell({ children }: { children: ReactNode }) {
         </div>
       </header>
       {/* A reset remounts the page, so half-filled forms are cleared too. */}
-      <main className={path === '/' ? 'bleed site' : path === '/erp/dokter/' ? 'bleed' : site ? 'site' : undefined}><Fragment key={epoch}>{children}</Fragment></main>
+      <main className={path === '/' ? 'bleed site' : site ? 'site' : path === '/erp/dokter/' ? 'bleed app' : path.startsWith('/lms/') ? 'app lms' : 'app'}><Fragment key={epoch}>{children}</Fragment></main>
       {site && <Footer />}
     </>
   );
