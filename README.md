@@ -2,7 +2,7 @@ Klinik Pusura: mockup yang bisa diklik untuk website, ERP, dan LMS klinik.\
 Semua data adalah **data contoh**. Tidak ada login, database, atau koneksi ke sistem luar.\
 Menjalankan: `npm ci && npm run build && npm start`, lalu buka http://localhost:3000 (Node.js 22.18 atau lebih baru).
 
-Repositori ini **privat**. Foto dan logo milik klien: jangan disebarkan di luar tim.
+Repositori ini publik supaya update otomatis masuk ke Vercel. Foto dan logo milik Klinik Pusura, jangan dipakai ulang. Jangan pernah menaruh `.env`, kata sandi, atau data pasien asli di sini.
 
 ## Menjalankan demo
 
